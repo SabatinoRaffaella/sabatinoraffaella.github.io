@@ -1,14 +1,136 @@
+body{
+	background-color: silver;
+}
+
 .bio{
   padding:10px;
-  margin:5px;
-  box-shadow: rgba(57,37,185,0.4);
-  font-size: 15px;
+  margin:5px auto;
+  
+  box-shadow: 4px 4px 12px rgba(57,37,185,0.4);
+  font-size: 1.5em;
   color: olive;
+  
+  display: flex;
+  flex-direction: column;
   flex-wrap: wrap;
+  
+  align-items: center;
   justify-content: right;
-  float: right;
+  width: 40%;
 }
 
 .archive{
-  flex: start;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start; /* allinea le cartelle a sinistra */
+  gap: 24px;
+  padding: 20px;
+}
+
+.folder p{
+	font-size: 20px;
+	height: 2%;
+}
+
+.proof_row{
+	display: flex;
+	flex-direction: row;
+	gap: 14px;
+	margin-top: 12px;
+}
+.folder.small img {
+  width: 85px;               /* leggermente più grande e leggibile */
+  flex-shrink: 0;            /* impedisce all'immagine di schiacciarsi */
+  border-radius: 6px;
+  border: 1.5px solid rebeccapurple;
+  cursor: zoom-in;           /* fa capire che si può cliccare */
+  transition: transform 0.2s ease;
+}
+
+.folder {
+  position: relative;
+  width: 280px;
+  padding: 16px;
+  margin-top: 14px;
+  background-color: ivory;
+  color: olive;
+  border: 2px solid olive;
+  border-radius: 0 10px 10px 10px;
+  box-shadow: 5px 5px 0px rgba(57, 37, 185, 0.4);
+  font-family: monospace;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: -2px;
+    width: 75px;
+    height: 12px;
+    background-color: olive;
+    border-radius: 6px 6px 0 0;
+  }
+
+  /* Sottocartella interna ("Proof inconfutabili") */
+  &.small {
+    width: 80%;             /* Si adatta all'interno della cartella madre */
+    padding: 10px;
+    margin-top: 18px;
+    background-color: lavender; /* Cambia sfondo per staccarla dalla madre */
+    border-color: rebeccapurple;
+    color: rebeccapurple;
+    box-shadow: 3px 3px 0px rgba(128, 128, 0, 0.35); /* Ombra oliva invertita! */
+
+    &::before {
+      content: "PROOF";      /* Etichetta direttamente sulla linguetta! */
+      top: -12px;
+      width: 55px;
+      height: 12px;
+      background-color: rebeccapurple;
+      color: ivory;
+      font-size: 9px;
+      line-height: 12px;
+      padding-left: 6px;
+    }
+
+    & img {
+      max-width: 100%;
+      display: block;
+      border-radius: 4px;
+      margin-top: 4px;
+    }
+  }
+}
+
+/* Effetto "pesca la cartella" al passaggio del mouse */
+.folder:hover {
+  transform: translate(-2px, -4px);
+  box-shadow: 8px 9px 0px rgba(57, 37, 185, 0.55);
+}
+
+.folder-icon {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.folder small {
+  opacity: 0.75;
+  font-size: 0.75rem;
+  margin-top: 6px;
+}
+
+.logs{
+  padding:10px;
+  margin:5px;
+  
+  box-shadow: 4px 4px 12px rgba(57,37,185,0.4);
+  font-size: 1.2em;
+  color: rgb(0, 71, 171);
+  
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  
+  align-items: right;
+  justify-content: right;
+  width: 45%;
 }
