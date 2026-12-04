@@ -1,1 +1,7 @@
-
+.bio{
+  padding:10px;
+  margin:5px;
+  box_shadow: rgba(57,37,185,0.4);
+  font_size: 2em;
+  font_color: olive;
+}
