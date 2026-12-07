@@ -119,18 +119,29 @@ body{
 }
 
 .logs{
+	color: rgb(0, 71, 171);
+}
+
+.logs.dev-page{
   padding:10px;
   margin:5px;
+  font-size: 24px;
+  font-family: Times New Roman;
   
   box-shadow: 4px 4px 12px rgba(57,37,185,0.4);
-  font-size: 1.2em;
-  color: rgb(0, 71, 171);
+  
+  width: 50%;
+}
+
+.logs.sidelogs{ 
+  position: fixed;
+  box-shadow: 4px 4px 12px rgba(57,37,185,0.4);
+  font-size: 1.5em;
   
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   flex-wrap: wrap;
   
-  align-items: right;
-  justify-content: right;
-  width: 45%;
+  right:0;
+  width: 10%;
 }
