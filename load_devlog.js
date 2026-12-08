@@ -7,7 +7,7 @@ const date = params.get("date");
 async function openNote(event, linkEl, date) {
   event.preventDefault(); // Stops the browser from navigating to devlog.html
 
-  const entry = notes.find(n => n.date === date);
+  const entry = devlogs.find(n => n.date === date);
   const article = linkEl.closest("article");
 
   // Swap the link for the title and a loading placeholder
