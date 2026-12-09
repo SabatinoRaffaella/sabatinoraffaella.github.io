@@ -34,5 +34,24 @@ const devlogs=
 			<br>
 			Css Knowledge is still going strong even if I'm mostly avoiding setting custom rules for colors, fonts, etc...<br>
 	`
+  },
+  {
+    "date": "09-12-2026",
+    "tag": "Search FIX? & Added Listing to App",
+    "title": "Trying to Remember...",
+    "note": `
+			Today I decided to ""Fix"" the substitution Codex did when showing search results;<br>
+			Thing was corrected fine without adding too much to the codebase so maybe it's fine???<br>
+			Honestly I don't really trust this thinga too much but the Flutter code seems fine when reading it.<br>
+			I also added for user the ability to add Listing they appear in the same spot as the button to add them.<br>
+			<br>
+			I'm still scratching my head for the Wishlist main screen because I would like to have the cards displayed <br>
+			with maybe the most favorable price I can find? I dunno the main appeal of a Wishlist is that you DESIRE the item in it <br>
+			
+			That's why I'm left thinking because I need to think about Price Retrieval (when is the right time to do it).<br>
+			<br>
+			Last feature I need before publishing the new version is Checkout which I fear alot even with Stripe guaranteeing 
+			me that stuff can't go too horribly wrong <*-*>
+	`
   }
 ]
