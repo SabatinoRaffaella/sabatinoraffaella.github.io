@@ -38,7 +38,7 @@ const devlogs=
   {
     "date": "09-12-2026",
     "tag": "Search FIX? & Added Listing to App",
-    "title": "Trying to Remember...",
+    "title": "Stuff Fixed & Wishlist&Checkout Concerns",
     "note": `
 			Today I decided to ""Fix"" the substitution Codex did when showing search results;<br>
 			Thing was corrected fine without adding too much to the codebase so maybe it's fine???<br>
