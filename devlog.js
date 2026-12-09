@@ -1,6 +1,16 @@
 const devlogs=
 [
   {
+    "date": "10-12-2026",
+    "tag": "TO-DO",
+    "title": "TO-DO List",
+    "note": 
+	`
+	  Scrivi Email a prof., prova lavastoviglie dopo email in caso salta corrente.<br>
+	  Porta a spasso Puffy e prova a finire Wishlist.
+	`
+  },
+  {
     "date": "03-12-2026",
     "tag": "Rust / Perf",
     "title": "Rust vs Flutter on heavy dictionary searchato",
