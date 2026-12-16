@@ -79,7 +79,7 @@ const devlogs=
 			<br>
 			I've tried out !*DA NEW AND IMPROVED COPY PASTER ASTROGICAL THINGA MAGIC THINGA*! <br>
 			and it performed like every other one on the task of finding the issue BRUH, we added logging as a desperate move <br>
-			<img src="memes/what's_going_on.jpeg"><img src="memes/I_can't_take_it_anymore.jpeg">
+			<img width="200px" height="200" src="memes/what's_going_on.jpeg"><img width="200px" height="200" src="memes/I_can't_take_it_anymore.jpeg">
 			To try and find out what's going on. <br>
 			Hopefully site being down is the reason I can't nab price history pvetty please, why does it need to break stuff that works?.
 	`
