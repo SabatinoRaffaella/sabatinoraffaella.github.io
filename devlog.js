@@ -1,13 +1,12 @@
 const devlogs=
 [
   {
-    "date": "10-12-2026",
+    "date": "16-12-2026",
     "tag": "TO-DO",
     "title": "TO-DO List",
     "note": 
 	`
-	  Scrivi Email a prof., prova lavastoviglie dopo email in caso salta corrente.<br>
-	  Porta a spasso Puffy e prova a finire Wishlist.
+		Finire Checkout, Controllare recupero del grafico dei prezzi e Controllare Log quando boottleneck si verifica.
 	`
   },
   {
@@ -62,6 +61,27 @@ const devlogs=
 			<br>
 			Last feature I need before publishing the new version is Checkout which I fear alot even with Stripe guaranteeing 
 			me that stuff can't go too horribly wrong <*-*>
+	`
+  }
+  {
+    "date": "16-12-2026",
+    "tag": "Wishlist History Graphs were fixed",
+    "title": "Wishlist pushed on 14 December",
+    "note": `
+			So yeah I pushed Wishlist after reading my Mockups with everything clear and <br>
+			fully explained the dumb Copypaster managed to mess up Price History loading but fixed it in no time. <br>
+			Issue is I wanted to diagnose where and how I can fix the bottleneck the Wishlist added? <br>
+			My only running hyphotesis is that it added extra pressure on image loader, which seems to only happen when <br>
+			Nothing is cached I guess?<br>
+			<br>
+			All of this situation is weird because there shouldn't be too many Race Conditions since I'm delaying loading stuff already.<br>
+			While also this happing intermettently so just once a day for reference at random times after not logging for too long. <br>
+			<br>
+			I've tried out !*DA NEW AND IMPROVED COPY PASTER ASTROGICAL THINGA MAGIC THINGA*! <br>
+			and it performed like every other one on the task of finding the issue BRUH, we added logging as a desperate move <br>
+			<img src="memes/what's_going_on.jpeg"><img src="memes/I_can't_take_it_anymore.jpeg">
+			To try and find out what's going on. <br>
+			Hopefully site being down is the reason I can't nab price history pvetty please, why does it need to break stuff that works?.
 	`
   }
 ]
