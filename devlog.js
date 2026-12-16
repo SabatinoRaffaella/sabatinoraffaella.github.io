@@ -62,7 +62,7 @@ const devlogs=
 			Last feature I need before publishing the new version is Checkout which I fear alot even with Stripe guaranteeing 
 			me that stuff can't go too horribly wrong <*-*>
 	`
-  }
+  },
   {
     "date": "16-12-2026",
     "tag": "Wishlist History Graphs were fixed",
