@@ -7,9 +7,13 @@
   <link rel="icon" type="image/png" href="favicon.png">
   <script src="devlog.js" defer></script>
   <script src="load_devlog.js" defer></script>
-  <title>Raffaella Sabatino — Frontend Developer</title>
+  <title>Raffaella Sabatino — Frontend Developer</title>  	
 </head>
-<header>	
+<header>
+	<div class="devlog-filter">
+	  <input type="date" id="date" />
+	</div>	
+	<button class="hide_logs" onClick="toggle_logs()">Toggle</button>	
 	<div id="devlog-list" class="logs sidelogs"></div>
     <div class="bio">
 	  <span class="bio-icon">Hi, I'm Raffaella👋</span>	

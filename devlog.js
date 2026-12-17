@@ -1,7 +1,7 @@
 const devlogs=
 [
   {
-    "date": "16-12-2026",
+    "date": "16/12/2026",
     "tag": "TO-DO",
     "title": "TO-DO List",
     "note": 
@@ -10,7 +10,7 @@ const devlogs=
 	`
   },
   {
-    "date": "03-12-2026",
+    "date": "03/12/2026",
     "tag": "Rust / Perf",
     "title": "Rust vs Flutter on heavy dictionary searchato",
     "note": 
@@ -19,14 +19,14 @@ const devlogs=
 	`
   },
   {
-	"date": "04-12-2026",
+	"date": "04/12/2026",
     "tag": "CSS",
     "title": "Folder-ception feat Gemini pure 100%water wasted and CSS",
     "note": `I've scroccato (not funny use) of Gemini to make a folder-ception sorry I'm a disappointment. 
              Also relearned Css Yey :D`
   },
   {
-    "date": "07-12-2026",
+    "date": "07/12/2026",
     "tag": "CSSx2",
     "title": "Trying to Remember...",
     "note": `
@@ -64,7 +64,7 @@ const devlogs=
 	`
   },
   {
-    "date": "16-12-2026",
+    "date": "16/12/2026",
     "tag": "Wishlist History Graphs were fixed",
     "title": "Wishlist pushed on 14 December",
     "note": `
@@ -88,7 +88,7 @@ const devlogs=
 	`
   },
   {
-    "date": "17-12-2026",
+    "date": "17/12/2026",
     "tag": "Hope",
     "title": "Da Finishinng Hope",
     "note": `
