@@ -88,7 +88,7 @@ const devlogs=
 	`
   },
   {
-    "date": "16-12-2026",
+    "date": "17-12-2026",
     "tag": "Hope",
     "title": "Da Finishinng Hope",
     "note": `
