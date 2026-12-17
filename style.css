@@ -149,13 +149,15 @@ body{
 }
 
 .hide_logs{
-	float: right;
+	position: fixed;
+	right: 0;
 	border-radius: 45px;
 	padding:15px;
 }
 
 .devlog-filter{
-	float: right;
+	right:60px;
+	position: fixed;
 	border-radius: 45px;
 	padding:15px;
 }
