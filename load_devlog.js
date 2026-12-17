@@ -4,23 +4,24 @@ const params = new URLSearchParams(window.location.search);
 let devlogs_copy = devlogs;
 
 const date = document.getElementById('date');
-let selectedDate = mricaDateToEU(date.value);
+let selectedDate;
+if(date){
+	selectedDate = mricaDateToEU(date.value);
+	date.addEventListener('change', () => {
+	devlogs_copy = devlogs;
+	selectedDate = mricaDateToEU(date.value);
+	renderDevlogs();
+	}	
+	);
+}
+else selectedDate= params;
 
 function mricaDateToEU(Mricadate){
 	return Mricadate.split('-').reverse().join('/');
 	
 }
 
-date.addEventListener('change', () => {
-	devlogs_copy = devlogs;
-	selectedDate = mricaDateToEU(date.value);
-	renderDevlogs();
-}	
-);
-
 function renderDevlogs() {	
-	console.log('selectedDate:', selectedDate);
-    console.log('prima data array:', devlogs_copy[0]?.date);
 	const list = selectedDate
     ? devlogs_copy.filter(entry => entry.date.startsWith(selectedDate))
     : devlogs_copy;
