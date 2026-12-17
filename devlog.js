@@ -86,5 +86,25 @@ const devlogs=
 			Hopefully site being down is the reason I can't nab price history pvetty please, why does it need to break stuff that works?.
 			
 	`
+  },
+  {
+    "date": "16-12-2026",
+    "tag": "Hope",
+    "title": "Da Finishinng Hope",
+    "note": `
+			I just want to be done with this crappy app honestly I really disliked working on it using the *Fancy Copypaster* but alas it's done now.<br>
+			Can't really go back now, today is the day I'll finalize Checkout <br>
+			<br>
+			I don't really like working with Codex because everything it does is just mediocre at best even with the best intentions and clear indications given. <br>
+			I also have a constant feeling of detachment, I don't own the Codebase and I don't wanna pretend I do <br>
+			<br>
+			The Only thing I could do to regain a bit of control back was adding some pixel arts I made, I can't wait to go back to coding properly <br>
+			I don't care what people say about this THINGA* being faster while not checking/reviewing their own codebase and accepting subpar output. <br>
+			While also delegating to it bug reports like I asked someone something about it and the best you can seriously do to give indications or clues <br>
+			about how it works is making the scrap machine generate a .md???? where the machine confirms what I said Seriously what in the heck???? <br>
+			<br>	
+			Sorry I know that dumping my thoughts online on an amateur "blog like Portfolio" isn't something anyone does, but I really wanted to dump my thoughts somewhere.
+	`
   }
+  
 ]
